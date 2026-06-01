@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fluent Minds</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background:rgba(218, 165, 32, 0.676);
+            color: black;
+    }
+
+    header {
+        background: blue;
+        color: blanchedalmond;
+        text-align: center;
+        padding: 25px;
+    }
+
+    nav {
+        background: #222222c1;
+        text-align: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 10px;
+        display: inline-block;
+    }
+
+    section {
+        background: white;
+        margin: 20px;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        color: blue;}
+    button {
+        background: #28c699;
+        color: black;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    button:hover {
+        background: #1ca66f;
+    }
+
+    /* CARDS */
+    .grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .card {
+        flex: 1;
+        min-width: 220px;
+        background: #fafafa;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .price {
+        font-size: 22px;
+        font-weight: bold;
+        color: #c62828;
+    }
+
+    iframe {
+        width: 100%;
+        height: 650px;
+        border: none;
+        border-radius: 10px;
+    }
+
+    footer {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+    }
+
+    .practice-box {
+        background: #fff5f5;
+        border: 1px dashed #c62828;
+        padding: 15px;
+        border-radius: 10px;
+        text-align: center;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Fluent Minds = Mentes Expertas</h1>
+    
+    <p>Math & Spanish Tutoring | Learn with Confidence</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#lessons">Lessons</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#practice">Practice</a>
+    <a href="#booking">Book</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Meet Your Teacher</h2>
+    <p>
+        I'm Carmen Ponce, a certified licensed teacher with 20+ years of experience in teaching Math and Spanish.
+        I help students build confidence, master skills, and succeed academically through personalized tutoring.
+    </p>
+    <button>Start Learning</button>
+</section>
+
+<section id="lessons">
+    <h2>Lessons</h2>
+    <ul>
+        <li>Spanish Conversation & Vocabulary</li>
+        <li>Grammar & Sentence Structure</li>
+        <li>Math Foundations</li>
+        <li>Algebra & Problem Solving</li>
+        <li>Homework Support</li>
+        <li>Test Preparation</li>
+    </ul>
+</section>
+
+<section id="pricing">
+    <h2>Pricing</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>1-on-1 Tutoring</h3>
+            <p class="price">$45 / hour</p>
+            <p>Personalized Math or Spanish instruction.</p>
+        </div>
+
+        <div class="card">
+            <h3>Homework Help</h3>
+            <p class="price">$35 / hour</p>
+            <p>Support with assignments and concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Test Prep</h3>
+            <p class="price">$50 / hour</p>
+            <p>Focused exam preparation sessions.</p>
+        </div>
+    </div>
+
+    <p style="margin-top:15px;">Payments accepted: Venmo | PayPal | CashApp | Zelle</p>
+</section>
+
+<section id="practice">
+    <h2>Practice Center</h2>
+
+    <div class="practice-box">
+        <p>Interactive practice coming soon:</p>
+        <ul style="list-style:none; padding:0;">
+            <li>🔢 Math Skills Drills</li>
+            <li>🇪🇸 Spanish Vocabulary Flashcards</li>
+            <li>🧠 Quiz Challenges</li>
+        </ul>
+        <button onclick="alert('Practice module coming soon!')">Start Practice</button>
+    </div>
+</section>
+
+<section id="booking">
+    <h2>Book a Session</h2>
+    <p>Select a time that works for you:</p>
+
+    <iframe 
+        src="https://https://calendar/30min">
+    </iframe>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: fluentdualminds @gmail.com</p>
+    <p>Reach out to schedule tutoring sessions.</p>
+</section>
+
+    <footer>
+    <p>&copy; 2026 Fluent Minds - Mentes Expertas. All rights reserved. | Todos los derechos reservados.</p>
+
+</footer>
+
+</body>
+</html>
